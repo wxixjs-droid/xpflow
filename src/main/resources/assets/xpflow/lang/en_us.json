@@ -1,0 +1,16 @@
+{
+	"xpflow.title": "XP Flow",
+	"xpflow.option.enabled": "Mod",
+	"xpflow.option.physics": "Bounce physics",
+	"xpflow.option.bar_sound": "Sound when orb hits bar",
+	"xpflow.option.bounciness": "Bounciness: %s%%",
+	"xpflow.option.orb_scale": "Orb size: %s%%",
+	"xpflow.option.flight_time": "Flight time: %ss",
+	"xpflow.option.wave": "Wave strength: %s%%",
+	"xpflow.on": "ON",
+	"xpflow.off": "OFF",
+	"xpflow.reset": "Reset",
+	"xpflow.done": "Done",
+	"key.category.xpflow.main": "XP Flow",
+	"key.xpflow.config": "Open XP Flow settings"
+}

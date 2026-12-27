@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "xpflow",
+	"version": "${version}",
+	"name": "XP Flow",
+	"description": "XP orbs bounce out of mobs with real physics and fly straight into your XP bar, which fills up with a smooth wave.",
+	"authors": ["zakat42"],
+	"license": "MIT",
+	"icon": "assets/xpflow/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.xpflow.XpFlowClient"]
+	},
+	"mixins": [
+		{ "config": "xpflow.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

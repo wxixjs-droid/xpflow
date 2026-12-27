@@ -1,0 +1,16 @@
+{
+	"xpflow.title": "XP Flow",
+	"xpflow.option.enabled": "Мод",
+	"xpflow.option.physics": "Физика отскоков",
+	"xpflow.option.bar_sound": "Звук при попадании в бар",
+	"xpflow.option.bounciness": "Упругость: %s%%",
+	"xpflow.option.orb_scale": "Размер шариков: %s%%",
+	"xpflow.option.flight_time": "Время полёта: %sс",
+	"xpflow.option.wave": "Сила волны: %s%%",
+	"xpflow.on": "ВКЛ",
+	"xpflow.off": "ВЫКЛ",
+	"xpflow.reset": "Сбросить",
+	"xpflow.done": "Готово",
+	"key.category.xpflow.main": "XP Flow",
+	"key.xpflow.config": "Настройки XP Flow"
+}

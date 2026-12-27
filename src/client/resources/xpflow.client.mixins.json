@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.xpflow.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientPacketListenerMixin",
+		"ContextualBarMixin",
+		"ExperienceBarMixin",
+		"ExperienceOrbRendererMixin",
+		"ExperienceOrbRenderStateMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
